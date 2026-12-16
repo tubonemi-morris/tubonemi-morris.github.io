@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morris Tubonemi | Help Desk and IT Support</title>
+  <meta name="description" content="Entry-level IT support and help desk portfolio: Ubuntu Server home lab, PC troubleshooting, and Cisco certifications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap">
+  <a class="brand" href="#top">Morris Tubonemi</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap" id="top">
+
+  <section class="hero">
+    <div>
+      <p class="role">Help Desk Technician | IT Support</p>
+      <h1>I find out what's wrong and get people working again.</h1>
+      <p class="lead">I've supported 100+ users a week, including non-technical people with Web3 wallet and account problems. I'm now building Linux and systems administration skills through a home lab and my IT degree at Ensign College.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="mTubonemi_Help_Desk_Resume.pdf">Download resume (PDF)</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="terminal" role="img" aria-label="Terminal showing commands run on the home lab server">
+      <div class="bar">morrisserver</div>
+      <pre><span class="dim">$</span> ssh morrisserver
+<span class="dim">$</span> sudo ufw status
+Status: active
+<span class="dim">$</span> sudo fail2ban-client status sshd
+<span class="dim">$</span> df -h /data
+<span class="dim">$</span> <span class="cursor"></span></pre>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="item">
+      <h3>Ubuntu Server home lab</h3>
+      <p class="meta">Personal project, 2026</p>
+      <p>I turned a retired HP EliteBook 8470p into a headless Ubuntu Server 26.04 LTS machine and manage it from another PC over SSH.</p>
+      <ul>
+        <li><strong>Problem:</strong> The laptop would not boot from USB, and it had driver and network failures.</li>
+        <li><strong>What I did:</strong> Traced the failures with Device Manager and hardware IDs, fixed a UEFI/Legacy mismatch, and installed from the hard drive. I then repartitioned the MBR disk with parted, removed Windows 7, and mounted a 264 GB data partition through /etc/fstab after fixing a UUID typo.</li>
+        <li><strong>Security:</strong> UFW firewall, SSH key login, and fail2ban, tested with a real IP ban.</li>
+      </ul>
+      <p class="tools">Ubuntu Server, SSH, parted, UFW, fail2ban</p>
+      <p class="links"><a href="https://github.com/tubonemi-morris">GitHub write-up</a> <a href="#">Medium article</a></p>
+    </article>
+
+    <article class="item">
+      <h3>PC troubleshooting help desk tickets</h3>
+      <p class="meta">Ensign College coursework, 2026</p>
+      <p>I worked three PC tickets and documented every action taken: overheating shutdowns after a CPU replacement, a beep with no video after a power outage, and a PC with no power at all.</p>
+      <p class="tools">Hardware diagnosis, ticket documentation</p>
+    </article>
+
+    <article class="item">
+      <h3>Workstation build under $1,500</h3>
+      <p class="meta">Ensign College coursework, 2026</p>
+      <p>I specified a full workstation (CPU, motherboard, RAM, NVMe storage, PSU, monitors, Windows 11 Pro) within budget and documented it as a help desk ticket.</p>
+      <p class="tools">Hardware selection, budgeting</p>
+    </article>
+
+    <article class="item">
+      <h3>Service Desk Simulator practice</h3>
+      <p class="meta">Self-study, 2026</p>
+      <p>I worked simulated tickets for password resets, account lockouts, software issues, and connectivity problems. I prioritized by urgency, applied escalation criteria, and wrote clear resolution notes.</p>
+      <p class="tools">Ticket triage, escalation, written communication</p>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <article class="item">
+      <h3>Community and Technical Support, Galxe</h3>
+      <p class="meta">Remote, part-time. Nov 2024 to Nov 2025</p>
+      <ul>
+        <li>Troubleshot account and wallet issues for 500+ Web3 users a month.</li>
+        <li>Wrote user guides, in the style of knowledge base articles, that improved onboarding efficiency by 25%.</li>
+        <li>Escalated recurring problems to engineering with documented details.</li>
+      </ul>
+    </article>
+
+    <article class="item">
+      <h3>Business Development Manager, MVM</h3>
+      <p class="meta">Remote. Jul 2025 to Dec 2025</p>
+      <ul>
+        <li>First point of contact for 80+ inbound prospects a day, with every contact logged in HubSpot CRM and a 75% on-time follow-up rate.</li>
+      </ul>
+    </article>
+
+    <article class="item">
+      <h3>Community Support, Alva Community</h3>
+      <p class="meta">Contract, part-time. Apr 2025 to Jul 2025</p>
+      <ul>
+        <li>Supported 1,000+ community members and helped build AI monitoring agents that sped up support responses.</li>
+      </ul>
+    </article>
+
+    <article class="item">
+      <h3>Customer Support, AsapTickets</h3>
+      <p class="meta">Sep 2023 to Sep 2024</p>
+      <ul>
+        <li>Resolved 100+ inquiries a week with an 80%+ first-contact resolution rate.</li>
+        <li>Cut escalations by 25% by handling ticket changes, cancellations, and refunds directly.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications and education</h2>
+    <ul class="plain">
+      <li><strong>Security and Connectivity Support</strong>, Cisco Networking Academy, Sep 2026</li>
+      <li><strong>Operating Systems Support</strong>, Cisco Networking Academy, Aug 2026</li>
+      <li><strong>IT Customer Support Basics</strong>, Cisco Networking Academy, Jul 2026</li>
+      <li><strong>AI Literacy and Data Literacy</strong>, IBM SkillsBuild, Jun to Jul 2026</li>
+      <li><strong>Introduction to Cybersecurity</strong>, Cisco Networking Academy, Jan 2026</li>
+      <li><strong>Bachelor of Applied Science, IT Systems Administration</strong>, Ensign College, Utah. In progress, expected Dec 2029</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I'm looking for an entry-level help desk or IT support role, remote or onsite.</p>
+    <p class="links">
+      <a href="mailto:tubonemi.orris@gmail.com">tubonemi.orris@gmail.com</a>
+      <a href="https://linkedin.com/in/morris-tubonemi">LinkedIn</a>
+      <a href="https://github.com/tubonemi-morris">GitHub</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="wrap">© 2026 Morris Tubonemi</footer>
+
+</body>
+</html>
